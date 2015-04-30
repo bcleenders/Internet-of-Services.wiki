@@ -13,3 +13,7 @@
 http://www.nber.org/papers/w13225.pdf
 
 ## 3. Hungarian algorithm
+
+## Other papers
+### A Constraint Programming Approach
+http://www.dcs.gla.ac.uk/~chrisu/public/Thesis/Thesis/Papers/SM%20in%20CP/CP01.pdf
